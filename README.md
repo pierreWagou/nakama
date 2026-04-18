@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:f5c2e7,25:cba6f7,50:b4befe,75:89dceb,100:f38ba8&text=Nakama&fontSize=60&fontColor=11111b&desc=co-op%20your%20way%20through%20the%20vaporwave&descSize=18&descAlignY=62&descAlign=50&fontAlignY=38&animation=fadeIn&fontAlign=50)
+![header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:f5c2e7,25:cba6f7,50:b4befe,75:89dceb,100:f38ba8&text=Nakama&fontSize=60&fontColor=11111b&desc=neon%20dreams%2C%20pixel%20screams&descSize=18&descAlignY=62&descAlign=50&fontAlignY=38&animation=fadeIn&fontAlign=50)
 
 ![Unity](https://img.shields.io/badge/Unity-2022.3.1f1-000000?logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
